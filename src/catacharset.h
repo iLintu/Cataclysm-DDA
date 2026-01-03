@@ -48,11 +48,6 @@ std::string utf8_truncate( const std::string &s, size_t length );
 std::string base64_encode( const std::string &str );
 std::string base64_decode( const std::string &str );
 
-std::wstring utf8_to_wstr( const std::string &str );
-std::string wstr_to_utf8( const std::wstring &wstr );
-
-std::string wstr_to_native( const std::wstring &wstr );
-
 std::string utf32_to_utf8( std::u32string_view str );
 std::u32string utf8_to_utf32( std::string_view str );
 

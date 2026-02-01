@@ -6382,7 +6382,7 @@ void game::draw_look_around_cursor( const tripoint &lp, const visibility_variabl
 }
 
 void game::print_all_tile_info( const tripoint &lp, const catacurses::window &w_look,
-                                const std::string &area_name, int column,
+                                std::string_view area_name, int column,
                                 int &line,
                                 const int last_line,
                                 const visibility_variables &cache )
@@ -6487,7 +6487,7 @@ void game::print_visibility_info( const catacurses::window &w_look, int column, 
 }
 
 void game::print_terrain_info( const tripoint &lp, const catacurses::window &w_look,
-                               const std::string &area_name, int column, int &line )
+                               std::string_view area_name, int column, int &line )
 {
     const int max_width = getmaxx( w_look ) - column - 1;
 

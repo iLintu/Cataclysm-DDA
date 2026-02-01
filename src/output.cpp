@@ -1393,6 +1393,13 @@ std::string to_upper_case( const std::string_view s )
     return utf32_to_utf8( u32s );
 }
 
+std::string to_lower_case( const std::string_view s )
+{
+    std::u32string u32s = utf8_to_utf32( s );
+    std::transform( u32s.begin(), u32s.end(), u32s.begin(), u32_to_lowercase );
+    return utf32_to_utf8( u32s );
+}
+
 // find the position of each non-printing tag in a string
 std::vector<size_t> get_tag_positions( const std::string_view s )
 {

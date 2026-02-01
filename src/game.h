@@ -655,7 +655,7 @@ class game
                                       int &line, int last_line, const visibility_variables &cache );
 
         // Shared method to print "look around" info
-        void print_all_tile_info( const tripoint_bub_ms &lp, const catacurses::window &w_look,
+        void print_all_tile_info( const tripoint &lp, const catacurses::window &w_look,
                                   std::string_view area_name, int column,
                                   int &line, int last_line, const visibility_variables &cache );
 
@@ -939,7 +939,7 @@ class game
         // Internal methods to show "look around" info
         void print_fields_info( const tripoint &lp, const catacurses::window &w_look, int column,
                                 int &line );
-        void print_terrain_info( const tripoint_bub_ms &lp, const catacurses::window &w_look,
+        void print_terrain_info( const tripoint &lp, const catacurses::window &w_look,
                                  std::string_view area_name, int column, int &line );
         void print_furniture_info( const tripoint &lp, const catacurses::window &w_look, int column,
                                    int &line );
